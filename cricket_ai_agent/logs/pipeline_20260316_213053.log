@@ -1,0 +1,13 @@
+2026-03-16 21:30:53,443 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: boundary
+2026-03-16 21:30:53,443 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: boundary
+2026-03-16 21:30:53,443 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: boundary
+2026-03-16 21:30:53,443 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: batting_acceleration
+2026-03-16 21:30:53,444 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: wicket
+2026-03-16 21:30:53,444 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: maiden_over
+2026-03-16 21:30:53,444 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: wicket
+2026-03-16 21:30:53,444 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: middle_order_collapse
+2026-03-16 21:30:53,444 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: maiden_over
+2026-03-16 21:30:53,445 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: bowling_pressure
+2026-03-16 21:30:53,445 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: partnership_building
+2026-03-16 21:30:53,445 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: powerplay_complete
+2026-03-16 21:30:53,445 | 023dbb44 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: death_overs_phase

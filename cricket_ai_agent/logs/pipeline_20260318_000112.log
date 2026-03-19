@@ -1,0 +1,8 @@
+2026-03-18 00:01:12,796 | 4ed4eca4 | TestStateEngineModule | SCORE_CHANGED | INFO | Score changed: +1 runs. Total: 1
+2026-03-18 00:01:12,799 | 4ed4eca4 | TestStateEngineModule | SCORE_CHANGED | INFO | Score changed: +4 runs. Total: 5
+2026-03-18 00:01:12,800 | 4ed4eca4 | TestStateEngineModule | BOUNDARY_SCORED | INFO | Boundary scored!
+2026-03-18 00:01:12,802 | 4ed4eca4 | TestStateEngineModule | SCORE_CHANGED | INFO | Score changed: +3 runs. Total: 8
+2026-03-18 00:01:12,805 | 4ed4eca4 | TestStateEngineModule | SCORE_CHANGED | INFO | Score changed: +1 runs. Total: 9
+2026-03-18 00:01:12,821 | 4ed4eca4 | TestStateEngineModule | OVER_PROGRESSION | INFO | Over Progression: Completed 1 overs.
+2026-03-18 00:01:12,821 | 4ed4eca4 | TestStateEngineModule | SCORE_CHANGED | INFO | Score changed: +6 runs. Total: 15
+2026-03-18 00:01:12,822 | 4ed4eca4 | TestStateEngineModule | BOUNDARY_SCORED | INFO | Boundary scored!

@@ -1,0 +1,24 @@
+{
+  "match_info": {
+    "team1": "India",
+    "team2": "Australia",
+    "format": "T20I",
+    "venue": "Wankhede Stadium, Mumbai",
+    "date": "2026-03-15",
+    "target": 185
+  },
+  "deliveries": [
+    {"runs": 0, "is_wicket": false, "is_boundary": false, "batsman": "Rohit Sharma", "bowler": "Mitchell Starc", "commentary": "Starc to Rohit, no run, defended solidly"},
+    {"runs": 4, "is_wicket": false, "is_boundary": true, "batsman": "Rohit Sharma", "bowler": "Mitchell Starc", "commentary": "Starc to Rohit, FOUR, pulled through midwicket"},
+    {"runs": 1, "is_wicket": false, "is_boundary": false, "batsman": "Rohit Sharma", "bowler": "Mitchell Starc", "commentary": "Starc to Rohit, single to mid-on"},
+    {"runs": 0, "is_wicket": false, "is_boundary": false, "batsman": "Virat Kohli", "bowler": "Mitchell Starc", "commentary": "Starc to Kohli, dot ball, left alone outside off"},
+    {"runs": 6, "is_wicket": false, "is_boundary": true, "batsman": "Virat Kohli", "bowler": "Mitchell Starc", "commentary": "Starc to Kohli, SIX, launched over long-on!"},
+    {"runs": 2, "is_wicket": false, "is_boundary": false, "batsman": "Virat Kohli", "bowler": "Mitchell Starc", "commentary": "Starc to Kohli, two runs to deep square leg"},
+    {"runs": 0, "is_wicket": false, "is_boundary": false, "batsman": "Rohit Sharma", "bowler": "Josh Hazlewood", "commentary": "Hazlewood to Rohit, dot, beaten outside off"},
+    {"runs": 4, "is_wicket": false, "is_boundary": true, "batsman": "Rohit Sharma", "bowler": "Josh Hazlewood", "commentary": "Hazlewood to Rohit, FOUR, cut past point"},
+    {"runs": 0, "is_wicket": false, "is_boundary": false, "batsman": "Rohit Sharma", "bowler": "Josh Hazlewood", "commentary": "Hazlewood to Rohit, dot, good length on off stump"},
+    {"runs": 0, "is_wicket": true, "is_boundary": false, "batsman": "Rohit Sharma", "bowler": "Josh Hazlewood", "commentary": "Hazlewood to Rohit, OUT! Caught behind, edged to the keeper!"},
+    {"runs": 0, "is_wicket": false, "is_boundary": false, "batsman": "KL Rahul", "bowler": "Josh Hazlewood", "commentary": "Hazlewood to Rahul, dot, tentative start"},
+    {"runs": 1, "is_wicket": false, "is_boundary": false, "batsman": "KL Rahul", "bowler": "Josh Hazlewood", "commentary": "Hazlewood to Rahul, single to third man"}
+  ]
+}

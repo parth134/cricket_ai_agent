@@ -1,0 +1,10 @@
+2026-03-16 16:48:49,576 | 868af04a | TestWatcherModule | API_POLL_START | INFO | Initiating API poll...
+2026-03-16 16:48:49,576 | 868af04a | TestWatcherModule | MOCK_API_CALL | INFO | Mock API: Returning Ball 1 data.
+2026-03-16 16:48:49,576 | 868af04a | TestWatcherModule | NEW_DELIVERY_DETECTED | INFO | New delivery detected or match state updated.
+2026-03-16 16:48:49,578 | 868af04a | TestWatcherModule | DATA_SAVED | INFO | Saved current ball data to data/current_ball.json
+2026-03-16 16:48:50,579 | 868af04a | TestWatcherModule | API_POLL_START | INFO | Initiating API poll...
+2026-03-16 16:48:50,589 | 868af04a | TestWatcherModule | MOCK_API_CALL | INFO | Mock API: Returning identical data.
+2026-03-16 16:48:51,589 | 868af04a | TestWatcherModule | API_POLL_START | INFO | Initiating API poll...
+2026-03-16 16:48:51,590 | 868af04a | TestWatcherModule | MOCK_API_CALL | INFO | Mock API: Returning Ball 2 data.
+2026-03-16 16:48:51,590 | 868af04a | TestWatcherModule | NEW_DELIVERY_DETECTED | INFO | New delivery detected or match state updated.
+2026-03-16 16:48:51,592 | 868af04a | TestWatcherModule | DATA_SAVED | INFO | Saved current ball data to data/current_ball.json

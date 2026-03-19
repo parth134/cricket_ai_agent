@@ -1,0 +1,13 @@
+2026-03-18 00:04:02,046 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: boundary
+2026-03-18 00:04:02,047 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: boundary
+2026-03-18 00:04:02,048 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: boundary
+2026-03-18 00:04:02,049 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: batting_acceleration
+2026-03-18 00:04:02,050 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: wicket
+2026-03-18 00:04:02,051 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: maiden_over
+2026-03-18 00:04:02,052 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: wicket
+2026-03-18 00:04:02,052 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: middle_order_collapse
+2026-03-18 00:04:02,053 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: maiden_over
+2026-03-18 00:04:02,053 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: bowling_pressure
+2026-03-18 00:04:02,054 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: partnership_building
+2026-03-18 00:04:02,054 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: powerplay_complete
+2026-03-18 00:04:02,055 | 5712b259 | TestEventDetectorModule | EVENT_TRIGGERED | INFO | Event Detected: death_overs_phase

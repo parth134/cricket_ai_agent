@@ -1,0 +1,3 @@
+2026-03-17 23:44:59,856 | 8c8abd3c | TestLoggerModule | GENERAL_LOG | INFO | This is a standard log message without a specific event type.
+2026-03-17 23:44:59,857 | 8c8abd3c | TestLoggerModule | TEST_EVENT | INFO | This is an info message with an event type.
+2026-03-17 23:44:59,858 | 8c8abd3c | TestLoggerModule | CRITICAL_EVENT | INFO | This is a critical system event.

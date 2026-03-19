@@ -1,0 +1,47 @@
+logging:
+  level: INFO
+  log_dir: "logs"
+  # Optional: specify console vs file logging levels independently
+  console_level: INFO
+  file_level: DEBUG
+
+watcher:
+  rapidapi_key: "YOUR_RAPIDAPI_KEY" # Replace with actual key
+  rapidapi_host: "cricbuzz-cricket.p.rapidapi.com"
+  endpoint_url: "https://cricbuzz-cricket.p.rapidapi.com/matches/v1/recent" # Example endpoint
+  polling_interval_seconds: 5
+  output_file: "data/current_ball.json"
+
+state_engine:
+  state_file: "state/match_state.json"
+
+event_guard:
+  time_window_seconds: 300 # 5 minutes default suppression
+
+retrieval:
+  db_path: "data/chromadb"
+  collection_name: "historical_matches"
+  top_k: 3
+
+parser_ai:
+  api_key: "AIzaSyDSN9H7kOmgjyDsPceytljFrpBf74ImdLI"
+  model_name: "gemini-2.0-flash"
+  temperature: 0.1  # Low temperature for consistent, structured parsing
+
+analyst_ai:
+  api_key: "AIzaSyDSN9H7kOmgjyDsPceytljFrpBf74ImdLI"
+  model_name: "gemini-2.0-flash"  # Using flash as pro may not be available on free tier
+  temperature: 0.7  # Higher temperature for creative, engaging commentary
+  max_output_tokens: 512
+
+output:
+  mode: "both"  # Options: "console", "file", "both"
+  output_dir: "reports"
+  commentary_file: "match_commentary.log"
+  show_metadata: true  # Show event type, source, latency alongside commentary
+
+replay:
+  enabled: false  # Set to true to use replay instead of live API
+  replay_file: "data/sample_replay.json"
+  delay_seconds: 1.0  # Delay between deliveries for realistic simulation
+  use_ai_commentary: false  # Set to true to use Gemini for commentary (uses quota)

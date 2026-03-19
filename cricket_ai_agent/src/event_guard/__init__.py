@@ -1,0 +1,1 @@
+# Event Guard Module Initialization

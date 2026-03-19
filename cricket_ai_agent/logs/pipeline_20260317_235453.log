@@ -1,0 +1,8 @@
+2026-03-17 23:54:53,984 | f7f570ee | TestStateEngineModule | SCORE_CHANGED | INFO | Score changed: +1 runs. Total: 1
+2026-03-17 23:54:53,986 | f7f570ee | TestStateEngineModule | SCORE_CHANGED | INFO | Score changed: +4 runs. Total: 5
+2026-03-17 23:54:53,987 | f7f570ee | TestStateEngineModule | BOUNDARY_SCORED | INFO | Boundary scored!
+2026-03-17 23:54:53,989 | f7f570ee | TestStateEngineModule | WICKET_FALLEN | INFO | Wicket fallen! Total Wickets: 1
+2026-03-17 23:54:53,991 | f7f570ee | TestStateEngineModule | SCORE_CHANGED | INFO | Score changed: +1 runs. Total: 6
+2026-03-17 23:54:53,993 | f7f570ee | TestStateEngineModule | OVER_PROGRESSION | INFO | Over Progression: Completed 1 overs.
+2026-03-17 23:54:53,994 | f7f570ee | TestStateEngineModule | SCORE_CHANGED | INFO | Score changed: +6 runs. Total: 12
+2026-03-17 23:54:53,994 | f7f570ee | TestStateEngineModule | BOUNDARY_SCORED | INFO | Boundary scored!

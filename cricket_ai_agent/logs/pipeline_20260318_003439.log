@@ -1,0 +1,6 @@
+2026-03-18 00:34:39,915 | f16c6430 | TestOutputModule | OUTPUT_INIT_SUCCESS | INFO | Commentary Output Engine initialized. Mode: both, Output: reports\test_commentary.log
+2026-03-18 00:34:39,918 | f16c6430 | TestOutputModule | COMMENTARY_DELIVERED | INFO | Commentary #1 delivered for 'wicket'. Mode: both
+2026-03-18 00:34:39,920 | f16c6430 | TestOutputModule | COMMENTARY_DELIVERED | INFO | Commentary #2 delivered for 'six'. Mode: both
+2026-03-18 00:34:39,921 | f16c6430 | TestOutputModule | COMMENTARY_DELIVERED | INFO | Commentary #3 delivered for 'middle_order_collapse'. Mode: both
+2026-03-18 00:34:39,922 | f16c6430 | TestOutputModule | OUTPUT_INIT_SUCCESS | INFO | Commentary Output Engine initialized. Mode: both, Output: reports\test_file_only.log
+2026-03-18 00:34:39,923 | f16c6430 | TestOutputModule | COMMENTARY_DELIVERED | INFO | Commentary #1 delivered for 'boundary'. Mode: file
